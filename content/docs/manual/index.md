@@ -236,9 +236,9 @@ problema.
 
 Para abrir **Detalhes da conversa**, clique na foto ou nas iniciais no cabeçalho da conversa, ou abra **Mais opções → Detalhes da conversa**. Use **Baixar histórico antigo automaticamente** para escolher como o Oiê recupera o histórico daquele grupo. Com a opção ligada, ele baixa mensagens antigas aos poucos. Com a opção desligada, pode buscá-las quando você usa **Mensagens anteriores** no topo da conversa ou faz uma busca, conforme o servidor permitir.
 
-Em uma conversa direta ou em um grupo, abra **Mais opções → Pesquisar mensagens**. Nos grupos, uma busca por texto também pode consultar o arquivo do servidor, quando disponível. Ative **Incluir histórico de edições** para encontrar versões anteriores de mensagens editadas. Use os [atalhos de busca](../atalhos/index.md#busca-na-conversa) para percorrer os resultados.
+Em uma conversa direta ou em um grupo, abra **Mais opções → Pesquisar mensagens**. Nos grupos, uma busca por texto também pode consultar o arquivo do servidor, quando disponível. Use os [atalhos de busca](../atalhos/index.md#busca-na-conversa) para percorrer os resultados.
 
-Na versão em desenvolvimento após a rc.59, abra **Filtros** para escolher a **Data inicial** ou a **Data final**. Em grupos, você também pode escolher um **Remetente** na lista de participantes e autores das mensagens carregadas. Você pode deixar o texto da busca em branco e preencher apenas um filtro. O intervalo inclui as duas datas e segue o fuso horário escolhido no Oiê.
+Na versão em desenvolvimento após a rc.59, abra **Filtros** para escolher a **Data inicial** ou a **Data final**. Em grupos, você também pode escolher um **Remetente** na lista de participantes e autores das mensagens carregadas. Você pode deixar o texto da busca em branco e preencher apenas um filtro. O intervalo inclui as duas datas e segue o fuso horário escolhido no Oiê. No mesmo painel, ative **Incluir retraídas** para buscar mensagens retraídas ou **Incluir histórico de edições** para encontrar versões anteriores. Ao abrir a busca, **Filtros** já vem expandido se algum filtro estiver ativo.
 
 [![Filtros da busca na conversa com o nome Nina e as duas datas preenchidas.](imagens/filtros-busca-conversa.webp)](imagens/filtros-busca-conversa.webp)
 
