@@ -83,6 +83,14 @@ bin/oiectl messages search --q 'trilha' \
   --account-ids PESSOAL_UUID --account-ids TRABALHO_UUID --output json
 ```
 
+Na API 0.46.0, em desenvolvimento após a rc.60, use `--sender` para buscar por parte do nome do remetente ou `--sender-name` para buscar pelo nome exato. Compile o motor e o CLI da mesma revisão. O exemplo usa apenas os filtros, com `--q ''`, e inclui as mensagens de 7 de novembro em UTC. [Revisão com os filtros da busca](https://github.com/araihu/oie/tree/85b8249fda442b88d85f3c5d2e57f35bda49c52c)
+
+```sh
+bin/oiectl messages search --conversation-id CONVERSATION_UUID --q '' \
+  --sender Nina --sent-from 2026-11-07T00:00:00Z \
+  --sent-before 2026-11-08T00:00:00Z --output json
+```
+
 Para enviar, substitua `CONVERSATION_UUID` pelo ID retornado em `conversations list` e `REQUEST_UUID` por um UUIDv7 novo para essa mensagem.
 
 ```sh
