@@ -25,9 +25,9 @@ Ao atualizar **Baixar**, confira também os comandos e requisitos do [guia de in
 
 ## Documentação do Oiê
 
-Os filtros de busca por remetente e data no manual e no guia do CLI foram
-conferidos na [revisão f2e3639 do Oiê](https://github.com/araihu/oie/tree/f2e3639f59ad5bc182c35b9f138bbb1719121d42),
-com a API 0.46.0 em desenvolvimento após a rc.59. O painel **Filtros** no manual acompanha a [revisão 9cca2f0 do Oiê](https://github.com/araihu/oie/tree/9cca2f0b69e3b735eae617a910a5d74e303b66f7).
+O manual e o guia do CLI descrevem os filtros de busca por remetente e data da
+[revisão 85b8249 do Oiê](https://github.com/araihu/oie/tree/85b8249fda442b88d85f3c5d2e57f35bda49c52c), com a API 0.46.0 em desenvolvimento.
+A [rc.60](https://github.com/araihu/oie/tree/v0.0.1-rc.60) usa a API 0.45.0.
 
 As seções **Ler conversas sem conexão** e **Pesquisar mensagens sem conexão**
 foram conferidas na [revisão 77af49c do Oiê](https://github.com/araihu/oie/tree/77af49ce87946f082f50571c505d51496e161a33),
