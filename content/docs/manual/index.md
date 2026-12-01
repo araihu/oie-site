@@ -179,6 +179,8 @@ Para ver **Detalhes da conversa**, clique na foto ou nas iniciais do cabeçalho.
 
 Ao conectar a conta, o Oiê respeita os favoritos XMPP marcados para entrada automática. Usa a parte antes do `@` no endereço da conta como apelido inicial. Se você escolheu outro apelido ou saiu explicitamente de um grupo no Oiê, essa decisão tem prioridade. Para entrar em um grupo salvo, abra a conversa e use **Entrar no grupo**.
 
+**Em desenvolvimento, após o instalador atual.** Em servidores com suporte a favoritos XMPP privados por grupo, quando você entra em um grupo e o servidor confirma a entrada, o Oiê salva um favorito com entrada automática. Assim, ao configurar a mesma conta em outro aparelho, ele também pode entrar no grupo. **Sair do grupo** desativa a entrada automática nesse favorito.
+
 Em **+ (Nova conversa)**, escolha **Entrar no grupo** ou **Criar grupo**. Para entrar ou criar um grupo, siga o formulário da opção escolhida. Selecione a conta e informe um endereço, como `trilha@grupos.exemplo.org`. Para entrar, você também pode colar um convite no formato `xmpp:trilha@grupos.exemplo.org?join`. Em um cartão de convite, **Ver grupo** abre o formulário com o endereço preenchido.
 
 A prévia pode mostrar nome, descrição, assunto, foto e número de participantes, conforme o que o serviço disponibiliza à conta selecionada. A entrada só acontece depois que você confirma. A criação de grupos depende do suporte do serviço XMPP. Se o grupo exigir senha, informe-a no formulário de entrada. Se a conexão cair depois que você confirmar, tente novamente. Ao reabrir o Oiê, ele verifica se o pedido foi aceito e só pede a senha outra vez se precisar reenviá-lo.
