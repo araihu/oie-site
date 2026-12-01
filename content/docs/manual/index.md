@@ -179,6 +179,10 @@ Para ver **Detalhes da conversa**, clique na foto ou nas iniciais do cabeçalho.
 
 Ao conectar a conta, o Oiê respeita os favoritos XMPP marcados para entrada automática. Usa a parte antes do `@` no endereço da conta como apelido inicial. Se você escolheu outro apelido ou saiu explicitamente de um grupo no Oiê, essa decisão tem prioridade. Para entrar em um grupo salvo, abra a conversa e use **Entrar no grupo**.
 
+Se você usa o desktop com o mesmo **motor remoto** da versão hospedada, os dois já compartilham os grupos em que a conta entrou. Para um **novo perfil local** entrar em um desses grupos, salve o endereço como favorito com entrada automática em um cliente XMPP da mesma conta. Em grupos protegidos, o novo perfil pode precisar da senha.
+
+**Em desenvolvimento, após o instalador atual.** Em servidores compatíveis, o Oiê salva o grupo nos favoritos privados da conta XMPP assim que o servidor confirma uma nova entrada. Se você já participava do grupo antes da atualização, pode usar **Sair do grupo** e depois **Entrar no grupo** para criar o favorito com entrada automática. Ao sair de um grupo que já está nos favoritos, o Oiê pede ao servidor que desative a entrada automática para a conta.
+
 Em **+ (Nova conversa)**, escolha **Entrar no grupo** ou **Criar grupo**. Para entrar ou criar um grupo, siga o formulário da opção escolhida. Selecione a conta e informe um endereço, como `trilha@grupos.exemplo.org`. Para entrar, você também pode colar um convite no formato `xmpp:trilha@grupos.exemplo.org?join`. Em um cartão de convite, **Ver grupo** abre o formulário com o endereço preenchido.
 
 A prévia pode mostrar nome, descrição, assunto, foto e número de participantes, conforme o que o serviço disponibiliza à conta selecionada. A entrada só acontece depois que você confirma. A criação de grupos depende do suporte do serviço XMPP. Se o grupo exigir senha, informe-a no formulário de entrada. Se a conexão cair depois que você confirmar, tente novamente. Ao reabrir o Oiê, ele verifica se o pedido foi aceito e só pede a senha outra vez se precisar reenviá-lo.
@@ -206,6 +210,8 @@ formulário aberto para você corrigir ou tentar de novo.
   **Arquivadas** e interrompe a entrada automática pelo Oiê. Isso funciona
   também para um grupo que não conectou. O grupo e o histórico salvo continuam
   disponíveis. Para trazê-lo de volta, use **Entrar no grupo** e informe o endereço.
+  Na versão em desenvolvimento, a remoção também desativa a entrada automática
+  no favorito XMPP da conta quando o servidor oferece esse recurso.
 - Se você for proprietário, entre no grupo e vá a **Mais opções → Gerenciar
   grupo → Detalhes → Excluir grupo para todos**. Confirme para excluir o grupo
   do servidor e remover todos os participantes. Quando o servidor confirmar,
