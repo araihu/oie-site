@@ -1,6 +1,6 @@
 ---
 title: Manual
-description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
+description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, ative a criptografia OMEMO, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
 language: pt-BR
 margo:
   imageViewer: true
@@ -161,6 +161,18 @@ A primeira mensagem de uma conversa direta sem histórico anterior pode aparecer
 ![Solicitação de mensagem arquivada com o endereço do remetente no cabeçalho e o botão Aceitar.](imagens/solicitacao-de-mensagem.webp "Solicitação de mensagem arquivada")
 
 Uma solicitação arquivada continua em **Arquivadas**, abaixo dos filtros da lista de conversas, mesmo se chegarem mais mensagens. Selecione **Arquivadas** novamente para voltar à lista principal. Se você aceitar uma solicitação de mensagem por lá, a conversa volta à lista principal. Em **Convite para grupo**, use **Entrar no grupo** para pedir a entrada. O conteúdo aparece quando o servidor XMPP confirma. Você também pode arquivar o convite e decidir depois.
+
+## Ativar OMEMO e verificar aparelhos
+
+Este recurso está em desenvolvimento para uma versão posterior à rc.59.
+
+Na conversa, toque na foto ou nas iniciais do cabeçalho para abrir **Detalhes da conversa**. Selecione **Criptografia OMEMO** e depois **Criptografar as próximas mensagens**. Em um perfil novo, essa escolha vale para a conversa aberta. A partir da primeira ativação, os backups do perfil exigem senha e as prévias automáticas de links ficam desativadas.
+
+Para verificar um aparelho, peça à pessoa a impressão digital por um canal em que você reconheça quem está falando. Ela pode abrir **Meus aparelhos → Compartilhar impressão digital** no mesmo painel. Cole a impressão digital ou o link de verificação, ou selecione uma imagem do código QR. Toque em **Conferir aparelho**, confira o endereço e a impressão digital e confirme em **Conferi esta impressão digital. Verificar aparelho**.
+
+[![Confirmação da impressão digital do aparelho de Bia dentro da conversa.](imagens/verificar-aparelho-omemo.webp)](imagens/verificar-aparelho-omemo-original.webp)
+
+Se uma mensagem aguardar verificação, **Verificar aparelhos** na própria mensagem abre esse painel. A mensagem continua na fila até poder ser enviada com criptografia. A opção **Enviar as próximas mensagens sem criptografia** vale apenas para mensagens novas.
 
 ## Remover uma conversa direta
 
