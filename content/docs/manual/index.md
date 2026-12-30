@@ -8,7 +8,7 @@ margo:
 
 # Manual do Oiê
 
-Este manual acompanha o [Oiê v0.0.1-rc.59](../../baixar/index.md).
+Este manual acompanha o [Oiê v0.0.1-rc.67](../../baixar/index.md).
 
 ## Navegar no celular
 
@@ -154,6 +154,10 @@ Quando a lista tiver mais de 100 conversas, selecione **Conversas mais antigas**
 
 [![Fim da lista de conversas com a opção Conversas mais antigas.](imagens/paginacao-conversas.webp)](imagens/paginacao-conversas.webp)
 
+No computador, a lista mantém a posição quando você troca de conversa. Se você deixar o ponteiro sobre uma conversa ou levar o foco até ela com o teclado, o Oiê começa a prepará-la sem marcar as mensagens como lidas.
+
+Por padrão, o Oiê mostra as 20 mensagens mais recentes ao abrir uma conversa e busca mais se houver espaço na tela. Role para cima para ler as anteriores.
+
 ## Solicitações de mensagem e convites recebidos
 
 A primeira mensagem de uma conversa direta sem histórico anterior pode aparecer como **Solicitação de mensagem**. Confira o endereço no cabeçalho. Use **Aceitar** para ler e responder, ou **Arquivar** para tirar a solicitação da lista principal. O conteúdo fica oculto até você aceitar.
@@ -164,7 +168,7 @@ Uma solicitação arquivada continua em **Arquivadas**, abaixo dos filtros da li
 
 ## Ativar OMEMO e verificar aparelhos
 
-Este recurso está em desenvolvimento para uma versão posterior à rc.59.
+A criptografia OMEMO está disponível a partir da rc.65.
 
 Na conversa, toque na foto ou nas iniciais do cabeçalho para abrir **Detalhes da conversa**. Selecione **Criptografia OMEMO** e depois **Criptografar as próximas mensagens**. Em um perfil novo, essa escolha vale para a conversa aberta. A partir da primeira ativação, os backups do perfil exigem senha e as prévias automáticas de links ficam desativadas.
 
@@ -193,7 +197,7 @@ Ao conectar a conta, o Oiê respeita os favoritos XMPP marcados para entrada aut
 
 Se você usa o desktop com o mesmo **motor remoto** da versão hospedada, os dois já compartilham os grupos em que a conta entrou. Para um **novo perfil local** entrar em um desses grupos, salve o endereço como favorito com entrada automática em um cliente XMPP da mesma conta. Em grupos protegidos, o novo perfil pode precisar da senha.
 
-**Em desenvolvimento, após o instalador atual.** Em servidores compatíveis, o Oiê salva o grupo nos favoritos privados da conta XMPP assim que o servidor confirma uma nova entrada. Se você já participava do grupo antes da atualização, pode usar **Sair do grupo** e depois **Entrar no grupo** para criar o favorito com entrada automática. Ao sair de um grupo que já está nos favoritos, o Oiê pede ao servidor que desative a entrada automática para a conta.
+A partir da rc.65, em servidores compatíveis, o Oiê salva o grupo nos favoritos privados da conta XMPP assim que o servidor confirma uma nova entrada. Se você já participava do grupo antes da atualização, pode usar **Sair do grupo** e depois **Entrar no grupo** para criar o favorito com entrada automática. Ao sair de um grupo que já está nos favoritos, o Oiê pede ao servidor que desative a entrada automática para a conta.
 
 Em **+ (Nova conversa)**, escolha **Entrar no grupo** ou **Criar grupo**. Para entrar ou criar um grupo, siga o formulário da opção escolhida. Selecione a conta e informe um endereço, como `trilha@grupos.exemplo.org`. Para entrar, você também pode colar um convite no formato `xmpp:trilha@grupos.exemplo.org?join`. Em um cartão de convite, **Ver grupo** abre o formulário com o endereço preenchido.
 
@@ -222,7 +226,7 @@ formulário aberto para você corrigir ou tentar de novo.
   **Arquivadas** e interrompe a entrada automática pelo Oiê. Isso funciona
   também para um grupo que não conectou. O grupo e o histórico salvo continuam
   disponíveis. Para trazê-lo de volta, use **Entrar no grupo** e informe o endereço.
-  Na versão em desenvolvimento, a remoção também desativa a entrada automática
+  A partir da rc.65, a remoção também desativa a entrada automática
   no favorito XMPP da conta quando o servidor oferece esse recurso.
 - Se você for proprietário, entre no grupo e vá a **Mais opções → Gerenciar
   grupo → Detalhes → Excluir grupo para todos**. Confirme para excluir o grupo
@@ -256,7 +260,7 @@ Para abrir **Detalhes da conversa**, clique na foto ou nas iniciais no cabeçalh
 
 Em uma conversa direta ou em um grupo, abra **Mais opções → Pesquisar mensagens**. Nos grupos, uma busca por texto também pode consultar o arquivo do servidor, quando disponível. Use os [atalhos de busca](../atalhos/index.md#busca-na-conversa) para percorrer os resultados.
 
-Na versão em desenvolvimento após a rc.60, abra **Filtros** para escolher a **Data inicial** ou a **Data final**. Em grupos, você também pode escolher um **Remetente** na lista de participantes e autores das mensagens carregadas. Basta escolher uma data ou um remetente para buscar nas mensagens guardadas, mesmo com o campo de pesquisa em branco. O intervalo inclui as duas datas e segue o fuso horário escolhido no Oiê. No mesmo painel, ative **Incluir retraídas** para buscar mensagens retraídas ou **Incluir histórico de edições** para encontrar versões anteriores. Ao abrir a busca, **Filtros** já vem expandido se algum filtro estiver ativo.
+A partir da rc.61, abra **Filtros** para escolher a **Data inicial** ou a **Data final**. Em grupos, você também pode escolher um **Remetente** na lista de participantes e autores das mensagens carregadas. Basta escolher uma data ou um remetente para buscar nas mensagens guardadas, mesmo com o campo de pesquisa em branco. O intervalo inclui as duas datas e segue o fuso horário escolhido no Oiê. No mesmo painel, ative **Incluir retraídas** para buscar mensagens retraídas ou **Incluir histórico de edições** para encontrar versões anteriores. Ao abrir a busca, **Filtros** já vem expandido se algum filtro estiver ativo.
 
 [![Filtros da busca na conversa com o nome Nina e as duas datas preenchidas.](imagens/filtros-busca-conversa.webp)](imagens/filtros-busca-conversa.webp)
 
@@ -539,7 +543,7 @@ o campo de pesquisa para voltar às conversas ou às mensagens do chat.
 
 [![Busca sem conexão por “endereço” com resultados nas conversas Casa e Viagem.](imagens/pesquisar-mensagens-sem-conexao.webp)](imagens/pesquisar-mensagens-sem-conexao.webp)
 
-Na versão em desenvolvimento após a rc.60, use **Filtros** para buscar por data em uma conversa salva. Nos grupos, você também pode escolher um remetente entre os autores das mensagens salvas no dispositivo.
+A partir da rc.61, use **Filtros** para buscar por data em uma conversa salva. Nos grupos, você também pode escolher um remetente entre os autores das mensagens salvas no dispositivo.
 
 A busca alcança o texto guardado neste navegador. Se a mensagem que você procura
 ficou fora da cópia salva, reconecte o Oiê para pesquisar o histórico completo
