@@ -83,7 +83,7 @@ bin/oiectl messages search --q 'trilha' \
   --account-ids PESSOAL_UUID --account-ids TRABALHO_UUID --output json
 ```
 
-Na API 0.46.0, em desenvolvimento após a rc.60, use `--sender` para buscar por parte do nome do remetente ou `--sender-name` para buscar pelo nome exato. Compile o motor e o CLI da mesma revisão. O exemplo usa apenas os filtros, com `--q ''`, e inclui as mensagens de 7 de novembro em UTC. [Revisão com os filtros da busca](https://github.com/araihu/oie/tree/85b8249fda442b88d85f3c5d2e57f35bda49c52c)
+A partir da rc.61 (API 0.46.0), use `--sender` para buscar por parte do nome do remetente ou `--sender-name` para buscar pelo nome exato. Compile o motor e o CLI da mesma revisão. O exemplo usa apenas os filtros, com `--q ''`, e inclui as mensagens de 7 de novembro em UTC. [Revisão com os filtros da busca](https://github.com/araihu/oie/tree/85b8249fda442b88d85f3c5d2e57f35bda49c52c)
 
 ```sh
 bin/oiectl messages search --conversation-id CONVERSATION_UUID --q '' \
