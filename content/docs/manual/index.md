@@ -8,7 +8,7 @@ margo:
 
 # Manual do Oiê
 
-Este manual acompanha o [Oiê v0.0.1-rc.66](../../baixar/index.md).
+Este manual acompanha o [Oiê v0.0.1-rc.67](../../baixar/index.md).
 
 ## Navegar no celular
 
@@ -154,7 +154,9 @@ Quando a lista tiver mais de 100 conversas, selecione **Conversas mais antigas**
 
 [![Fim da lista de conversas com a opção Conversas mais antigas.](imagens/paginacao-conversas.webp)](imagens/paginacao-conversas.webp)
 
-Na rc.66, a lista mantém a posição quando você troca de conversa no computador. Por padrão, o Oiê mostra as 20 mensagens mais recentes ao abrir uma conversa e busca mais se houver espaço na tela. Role para cima para ler as anteriores.
+No computador, a lista mantém a posição quando você troca de conversa. Se você deixar o ponteiro sobre uma conversa ou levar o foco até ela com o teclado, o Oiê começa a prepará-la sem marcar as mensagens como lidas.
+
+Por padrão, o Oiê mostra as 20 mensagens mais recentes ao abrir uma conversa e busca mais se houver espaço na tela. Role para cima para ler as anteriores.
 
 ## Solicitações de mensagem e convites recebidos
 
