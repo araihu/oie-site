@@ -1,6 +1,6 @@
 ---
 title: Atalhos
-description: Abra a busca geral com Ctrl + K ou ⌘ + K e use o teclado para percorrer mensagens, menções e sugestões de emoji.
+description: Abra a busca geral com Ctrl + K ou ⌘ + K e use o teclado para ampliar imagens ou percorrer mensagens, menções e sugestões de emoji.
 language: pt-BR
 margo:
   imageViewer: true
@@ -38,6 +38,17 @@ Em **Configurações → Este dispositivo**, use **Idiomas dos atalhos de emoji*
 ## Busca na conversa
 
 Na conversa, abra **Mais opções** e selecione **Pesquisar mensagens**. Com o foco no campo de busca, **Enter** ou **↓** vai para o próximo resultado mais antigo. **Shift + Enter** ou **↑** volta para um resultado mais recente. **Esc** fecha a busca.
+
+## Imagens
+
+Abra a imagem e use **Tab** para colocar o foco nela.
+
+| Tecla | Ação |
+| --- | --- |
+| **+** ou **−** | Amplia ou reduz a imagem. |
+| **Setas** | Deslocam a imagem ampliada. |
+| **0** ou **Home** | Volta a mostrar a imagem inteira. |
+| **Esc** | Fecha primeiro o menu aberto ou sai da tela cheia. Com a imagem em primeiro plano, fecha o visualizador. |
 
 ## Barra lateral
 

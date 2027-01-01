@@ -1,6 +1,6 @@
 ---
 title: Manual
-description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, ative a criptografia OMEMO, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
+description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, ative a criptografia OMEMO, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, amplie imagens, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
 language: pt-BR
 margo:
   imageViewer: true
@@ -333,6 +333,16 @@ A partir da rc.58, as figurinhas aparecem inteiras e em tamanho compacto dentro 
 No menu do cartão, use **Carregar imagem** quando a prévia ainda não estiver visível ou **Ir para a mensagem** para voltar à conversa de origem. Selecione um documento para abri-lo. Se a prévia falhar, use **Tentar novamente** quando essa opção aparecer. O cabeçalho também permite baixar o arquivo ou abrir o endereço original.
 
 Na conversa, se a imagem ainda não apareceu, abra **Ações da mensagem** e escolha **Carregar imagem**. Se houver várias imagens na mensagem, escolha o arquivo pelo nome ou pelo número.
+
+### Ampliar uma imagem
+
+Abra a miniatura na conversa, em **Mídia** ou nas favoritas. A miniatura fica visível enquanto o Oiê baixa o original. Se o download falhar, toque em **Tentar novamente**.
+
+No celular, toque na imagem para ocultar ou mostrar os controles. Toque duas vezes no detalhe que quer ver ou afaste dois dedos para ampliar. Arraste para explorar a imagem ampliada. Toque duas vezes de novo para ver a imagem inteira. Com a imagem ajustada, arraste para baixo para fechar.
+
+No computador, dê um clique duplo para ampliar ou voltar ao tamanho ajustado. Em **Controles da imagem**, escolha **Ajustar à largura** para ler uma captura de tela comprida ou **1:1** para ver o tamanho real. Se o navegador oferecer **Tela cheia**, use o botão no topo da imagem.
+
+[![Visualizador no celular com as opções Ajustar, Ajustar à largura, Ajustar à altura e 1:1 acima dos controles de zoom.](imagens/controles-da-imagem.webp)](imagens/controles-da-imagem-original.webp)
 
 ### Reprodução de áudio
 
