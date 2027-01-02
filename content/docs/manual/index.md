@@ -1,6 +1,6 @@
 ---
 title: Manual
-description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, ative a criptografia OMEMO, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
+description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, ative a criptografia OMEMO, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, percorra a galeria de imagens, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
 language: pt-BR
 margo:
   imageViewer: true
@@ -333,6 +333,43 @@ A partir da rc.58, as figurinhas aparecem inteiras e em tamanho compacto dentro 
 No menu do cartão, use **Carregar imagem** quando a prévia ainda não estiver visível ou **Ir para a mensagem** para voltar à conversa de origem. Selecione um documento para abri-lo. Se a prévia falhar, use **Tentar novamente** quando essa opção aparecer. O cabeçalho também permite baixar o arquivo ou abrir o endereço original.
 
 Na conversa, se a imagem ainda não apareceu, abra **Ações da mensagem** e escolha **Carregar imagem**. Se houver várias imagens na mensagem, escolha o arquivo pelo nome ou pelo número.
+
+### Ampliar uma imagem
+
+A galeria, os controles de zoom e as ações do visualizador ainda não fazem parte da rc.67.
+
+Abra a miniatura na conversa, em **Mídia** ou nas favoritas. A miniatura fica visível enquanto o Oiê baixa o original. Se o download falhar, toque em **Tentar novamente**.
+
+No celular, toque na imagem para ocultar ou mostrar os controles. Toque duas vezes no detalhe que quer ver ou afaste dois dedos para ampliar. Arraste para explorar a imagem ampliada. Toque duas vezes de novo para ver a imagem inteira. Com a imagem ajustada, arraste para baixo para fechar.
+
+No computador, dê um clique duplo para ampliar ou voltar ao tamanho ajustado. Em **Controles da imagem**, escolha **Ajustar à largura** para ler uma captura de tela comprida ou **1:1** para ver o tamanho real. Se o navegador oferecer **Tela cheia**, use o botão no topo da imagem.
+
+[![Visualizador no celular com as opções Ajustar, Ajustar à largura, Ajustar à altura e 1:1 acima dos controles de zoom.](imagens/controles-da-imagem.webp)](imagens/controles-da-imagem-original.webp)
+
+### Percorrer as imagens da conversa
+
+Mesmo se você abrir uma foto em **Mídia** ou **Favoritas**, a galeria mostra só as imagens da conversa de origem, em ordem cronológica.
+
+Com a foto inteira à vista, deslize para a esquerda para ver a próxima ou para a direita para voltar. Se a foto estiver ampliada, arrastar move a própria imagem. Para trocar de foto sem ajustar o zoom antes, toque em uma miniatura ou nas setas ao lado dos controles.
+
+[![Galeria no iPhone com uma foto selecionada na faixa de miniaturas e setas para ver a imagem anterior ou a próxima.](imagens/galeria-da-conversa.webp)](imagens/galeria-da-conversa-original.webp)
+
+Feche a galeria para voltar ao ponto de onde saiu. Para abrir a conversa na foto que está vendo, escolha **Ir para a mensagem** no menu de três pontos.
+
+### Compartilhar, copiar ou salvar uma imagem
+
+Com a imagem aberta, toque nos três pontos no topo da tela para abrir **Ações da imagem**. Aguarde o original carregar para usar as opções do dispositivo.
+
+- **Copiar imagem** permite colar a imagem em outro app. Para manter a animação de um GIF, salve ou compartilhe o original.
+- **Salvar imagem original** mantém o nome e o conteúdo do arquivo. No aplicativo para computador, escolha onde salvá-lo.
+- **Ir para a mensagem** abre a conversa na mensagem que contém a imagem.
+- **Compartilhar** abre as opções de envio do dispositivo. Se cancelar, você volta à foto com o mesmo zoom.
+
+As opções de copiar e compartilhar dependem do dispositivo e do navegador. Se uma delas não aparecer ou falhar, use **Salvar imagem original**.
+
+[![Menu Ações da imagem no iPhone com as opções de copiar, salvar, ir para a mensagem e compartilhar.](imagens/acoes-da-imagem.webp)](imagens/acoes-da-imagem-original.webp)
+
+A estrela no topo marca a mensagem inteira como favorita, mesmo quando ela contém várias imagens. Para consultar o nome, o formato e o tamanho do arquivo, abra **Informações da imagem**.
 
 ### Reprodução de áudio
 
