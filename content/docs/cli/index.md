@@ -170,4 +170,12 @@ Na retomada, use o ID do último evento que você processou por completo. Use `-
 
 Com o CLI compilado da rc.9, `shared content list --include-first-page-counts` inclui a contagem da primeira página de mídia, links e documentos com os filtros usados na consulta.
 
+Com o motor e o CLI compilados a partir do [contrato 0.49.0 em desenvolvimento](https://github.com/araihu/oie/blob/12030b730b5dbc54756765e78e04aeab7c341655/api/openapi.yaml), você pode consultar as fotos próximas a uma imagem da conversa. Esse comando ainda não faz parte da rc.67. Use o valor de `preview.id` da imagem em `shared content list` e os identificadores da mesma conta e conversa.
+
+```sh
+bin/oiectl shared-content get-image-context --engine-id ENGINE_UUID --account-id ACCOUNT_UUID --conversation-id CONVERSATION_UUID --preview-id PREVIEW_UUID --direction around --limit 2 --output json
+```
+
+O exemplo retorna a foto escolhida e até duas imagens de cada lado. Para continuar, use `older` com o identificador da primeira imagem ou `newer` com o da última. A próxima página exclui a foto usada como referência.
+
 Acrescente `--help` ao grupo ou comando para ver as opções da sua versão, por exemplo `bin/oiectl messages send --help`. Consulte o [contrato OpenAPI 0.30.1 da release do CLI](https://oapi.araihu.com/catalogs/oie/documents/engine-v0.30.1/), o [contrato 0.42.0 usado pela rc.50](https://github.com/araihu/oie/blob/v0.0.1-rc.50/api/openapi.yaml) ou a [prévia do contrato no catálogo](https://oapi.araihu.com/catalogs/oie/documents/engine-next/).

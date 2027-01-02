@@ -46,7 +46,7 @@ As tabelas deste recorte guardam [respostas](catalogo/message_replies.md), [estr
 
 ### Conteúdo compartilhado
 
-[Referências extraídas das mensagens](catalogo/shared_content.md) alimentam as abas de mídia, links e documentos. As [entradas ordenadas](catalogo/shared_catalog_order.md) registram a posição das referências em cada escopo e aba.
+[Referências extraídas das mensagens](catalogo/shared_content.md) alimentam as abas de mídia, links e documentos. As [entradas ordenadas](catalogo/shared_catalog_order.md) registram a posição das referências em cada escopo e aba. A [migração 59 em desenvolvimento](https://github.com/araihu/oie/tree/12030b730b5dbc54756765e78e04aeab7c341655) acrescenta uma ordem exclusiva para as imagens de cada conversa. A galeria usa essa ordem para buscar as fotos anteriores e seguintes.
 
 ![Chaves estrangeiras das tabelas de conteúdo compartilhado, prévias e catálogo](diagramas/conteudo.svg "DER de conteúdo compartilhado")
 

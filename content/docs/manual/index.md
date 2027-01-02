@@ -1,6 +1,6 @@
 ---
 title: Manual
-description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, ative a criptografia OMEMO, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, amplie imagens, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
+description: Escolha o motor local ou remoto, conecte ou remova contas XMPP, gerencie contatos e presença, ative a criptografia OMEMO, marque conversas como lidas ou não lidas, gerencie grupos, busque e encaminhe mensagens, configure notificações, consulte conversas recentes sem conexão, envie mensagens e anexos, percorra a galeria de imagens, consulte o diagnóstico e gerencie a retenção e exclusão de dados.
 language: pt-BR
 margo:
   imageViewer: true
@@ -336,7 +336,7 @@ Na conversa, se a imagem ainda não apareceu, abra **Ações da mensagem** e esc
 
 ### Ampliar uma imagem
 
-Os controles de zoom e as ações do visualizador estão em desenvolvimento e ainda não fazem parte da rc.67.
+A galeria, os controles de zoom e as ações do visualizador ainda não fazem parte da rc.67.
 
 Abra a miniatura na conversa, em **Mídia** ou nas favoritas. A miniatura fica visível enquanto o Oiê baixa o original. Se o download falhar, toque em **Tentar novamente**.
 
@@ -345,6 +345,16 @@ No celular, toque na imagem para ocultar ou mostrar os controles. Toque duas vez
 No computador, dê um clique duplo para ampliar ou voltar ao tamanho ajustado. Em **Controles da imagem**, escolha **Ajustar à largura** para ler uma captura de tela comprida ou **1:1** para ver o tamanho real. Se o navegador oferecer **Tela cheia**, use o botão no topo da imagem.
 
 [![Visualizador no celular com as opções Ajustar, Ajustar à largura, Ajustar à altura e 1:1 acima dos controles de zoom.](imagens/controles-da-imagem.webp)](imagens/controles-da-imagem-original.webp)
+
+### Percorrer as imagens da conversa
+
+Mesmo se você abrir uma foto em **Mídia** ou **Favoritas**, a galeria mostra só as imagens da conversa de origem, em ordem cronológica.
+
+Com a foto inteira à vista, deslize para a esquerda para ver a próxima ou para a direita para voltar. Se a foto estiver ampliada, arrastar move a própria imagem. Para trocar de foto sem ajustar o zoom antes, toque em uma miniatura ou nas setas ao lado dos controles.
+
+[![Galeria no iPhone com uma foto selecionada na faixa de miniaturas e setas para ver a imagem anterior ou a próxima.](imagens/galeria-da-conversa.webp)](imagens/galeria-da-conversa-original.webp)
+
+Feche a galeria para voltar ao ponto de onde saiu. Para abrir a conversa na foto que está vendo, escolha **Ir para a mensagem** no menu de três pontos.
 
 ### Compartilhar, copiar ou salvar uma imagem
 

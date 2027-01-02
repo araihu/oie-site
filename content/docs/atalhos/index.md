@@ -1,6 +1,6 @@
 ---
 title: Atalhos
-description: Abra a busca geral com Ctrl + K ou ⌘ + K e use o teclado para ampliar imagens ou percorrer mensagens, menções e sugestões de emoji.
+description: Abra a busca geral com Ctrl + K ou ⌘ + K e use o teclado para percorrer a galeria de imagens, mensagens, menções e sugestões de emoji.
 language: pt-BR
 margo:
   imageViewer: true
@@ -46,7 +46,8 @@ Os atalhos do [visualizador de imagens](../manual/index.md#ampliar-uma-imagem) a
 | Tecla | Ação |
 | --- | --- |
 | **+** ou **−** | Amplia ou reduz a imagem. |
-| **Setas** | Deslocam a imagem ampliada. |
+| **←** ou **→** | Com a imagem inteira à vista, abre a foto anterior ou a próxima da conversa. |
+| **Setas** | Com zoom, deslocam a imagem sem trocar de foto. |
 | **0** ou **Home** | Volta a mostrar a imagem inteira. |
 | **Esc** | Fecha primeiro o menu aberto ou sai da tela cheia. Com a imagem em primeiro plano, fecha o visualizador. |
 
