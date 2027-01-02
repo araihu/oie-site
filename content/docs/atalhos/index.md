@@ -41,7 +41,7 @@ Na conversa, abra **Mais opções** e selecione **Pesquisar mensagens**. Com o f
 
 ## Imagens
 
-Abra a imagem e use **Tab** para colocar o foco nela.
+Os atalhos do [visualizador de imagens](../manual/index.md#ampliar-uma-imagem) ainda não fazem parte da rc.67. Abra a imagem e use **Tab** para colocar o foco nela.
 
 | Tecla | Ação |
 | --- | --- |

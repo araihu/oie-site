@@ -336,6 +336,8 @@ Na conversa, se a imagem ainda não apareceu, abra **Ações da mensagem** e esc
 
 ### Ampliar uma imagem
 
+Os controles de zoom e as ações do visualizador estão em desenvolvimento e ainda não fazem parte da rc.67.
+
 Abra a miniatura na conversa, em **Mídia** ou nas favoritas. A miniatura fica visível enquanto o Oiê baixa o original. Se o download falhar, toque em **Tentar novamente**.
 
 No celular, toque na imagem para ocultar ou mostrar os controles. Toque duas vezes no detalhe que quer ver ou afaste dois dedos para ampliar. Arraste para explorar a imagem ampliada. Toque duas vezes de novo para ver a imagem inteira. Com a imagem ajustada, arraste para baixo para fechar.
@@ -343,6 +345,21 @@ No celular, toque na imagem para ocultar ou mostrar os controles. Toque duas vez
 No computador, dê um clique duplo para ampliar ou voltar ao tamanho ajustado. Em **Controles da imagem**, escolha **Ajustar à largura** para ler uma captura de tela comprida ou **1:1** para ver o tamanho real. Se o navegador oferecer **Tela cheia**, use o botão no topo da imagem.
 
 [![Visualizador no celular com as opções Ajustar, Ajustar à largura, Ajustar à altura e 1:1 acima dos controles de zoom.](imagens/controles-da-imagem.webp)](imagens/controles-da-imagem-original.webp)
+
+### Compartilhar, copiar ou salvar uma imagem
+
+Com a imagem aberta, toque nos três pontos no topo da tela para abrir **Ações da imagem**. Aguarde o original carregar para usar as opções do dispositivo.
+
+- **Copiar imagem** permite colar a imagem em outro app. Para manter a animação de um GIF, salve ou compartilhe o original.
+- **Salvar imagem original** mantém o nome e o conteúdo do arquivo. No aplicativo para computador, escolha onde salvá-lo.
+- **Ir para a mensagem** abre a conversa na mensagem que contém a imagem.
+- **Compartilhar** abre as opções de envio do dispositivo. Se cancelar, você volta à foto com o mesmo zoom.
+
+As opções de copiar e compartilhar dependem do dispositivo e do navegador. Se uma delas não aparecer ou falhar, use **Salvar imagem original**.
+
+[![Menu Ações da imagem no iPhone com as opções de copiar, salvar, ir para a mensagem e compartilhar.](imagens/acoes-da-imagem.webp)](imagens/acoes-da-imagem-original.webp)
+
+A estrela no topo marca a mensagem inteira como favorita, mesmo quando ela contém várias imagens. Para consultar o nome, o formato e o tamanho do arquivo, abra **Informações da imagem**.
 
 ### Reprodução de áudio
 
